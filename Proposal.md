@@ -67,7 +67,7 @@ The following timeline is shown in two week increments to show what we would lik
 
 **Note**: Along with each task listed, a good level of testing will also be completed
 
-#### Quarter 1
+### Quarter 1
 - End of Week 5
    - Nav bar created (Jen)
    - Ability to switch to each section of scrollable page available
@@ -95,7 +95,7 @@ The following timeline is shown in two week increments to show what we would lik
    - Have nice looking animation for the tree filling done (Sarah)
    - Work on surrounding bugs, testing, and issues (Ben, Jen)
 
-### Quarter 2
+#### Quarter 2
 - End of Week 1
    - Have admin verification page almost if not fully done (Ben/Sarah)
    - MVP should be done here
