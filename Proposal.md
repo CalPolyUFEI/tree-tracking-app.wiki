@@ -129,5 +129,5 @@ The following timeline is shown in two week increments to show what we would lik
 
 ## Check-Ins
 
-From this point forward, we would like to have meet-ups with both Dr. Ventura and Dr. Yost bi-weekly on Monday afternoons, around 3 PM. This is to keep our advisors up to date with the work that we have done and to establish a nice sprint timeline.
+From this point forward, we would like to have meet-ups with both Dr. Ventura and Dr. Yost bi-weekly on Monday afternoons, around 4 PM (Week 6, 8, 10). This is to keep our advisors up to date with the work that we have done and to establish a nice sprint timeline.
 
