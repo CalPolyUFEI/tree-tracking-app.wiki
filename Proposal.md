@@ -70,7 +70,6 @@ The following timeline is shown in two week increments to show what we would lik
 ### Quarter 1
 - End of Week 5
    - Nav bar created (Jen)
-   - Ability to switch to each section of scrollable page available
    - Footer made (Ben)
    - Setup Mongo backend infrastructure — Atlas (Ben)
    - Research best solution possible for map, get a good sense for what possible APIs available, etc. - start some implementation (Sarah, Eshley)
