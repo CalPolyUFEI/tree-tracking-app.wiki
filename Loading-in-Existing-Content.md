@@ -1,0 +1,1 @@
+Jenn Yost's starter data can be converted by using the `convert_starter_data.py` Python script and passing in the file. After the script finishes, you can simply import the data by uploading the generated file, which is the same file name as the given input file but with spaces replaced as underscores.
