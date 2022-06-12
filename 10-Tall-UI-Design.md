@@ -1,16 +1,15 @@
 Here is the link to the [Figma](https://www.figma.com/file/2Sry0zZ9sSkorul03pNOgG/Prototype?node-id=0%3A1) that hosts the design for the site. The Figma hosts three pages: one for the prototype, one for the design iterations and places we looked for standards in the product space, and one holding UX deliverables that we compiled after conducting initial user interviews.
 
 ## The Prototype
-The prototype page holds the final high fidelity prototype that highly resembles what the site looks at the time of writing this document. The FAQ page is missing from the designs as we wanted to follow standards when creating this section. Accordions are extremely common for this, and Material UI provides a great library for accordions that we worked with to present the information we needed.
+The prototype page holds the final high fidelity prototype that highly resembles what the site looks at the time of writing this document. The FAQ page is missing from the designs as the standards that we followed for this page is an accordion component; there was no extra designing that truly needed to be done. Material UI provides a great library for accordions that we worked with to present the information we needed.
 
 ## Iterations and Inspiration
+Because this site is something that needs to be functional for large amounts of people, we wanted to make sure that the design matched expectations of similar sites.  After doing some competitive analysis/research on other green movements across the world, we decided that a single page, scrollable layout for the site would be the best option. At first, we were looking into colors that were very similar to the colors we found from competitive sites. Our advisor, Dr. Jenn Yost, then supplied the color palette that matched other [UFEI](https://ufei.calpoly.edu/) branding; these colors were chosen by the original curators of the UFEI site. We landed on a font in a similar fashion. As you can see on the page in the Figma, we experimented with a lot of fonts and ended up using Open Sans, which we found out was the font used for the UFEI site. 
+
+The iterations of the first screen and post registration page of the prototype that you see experiment with the layout of information; the colors, fonts, and content are all the same. This experimentation was necessary to create a site whose organization is usable, nice to look at, and, at the forefront, has easy-to-read data. The other pages that you see are the extra slides that we originally thought of before changing our end product and implementing the FAQ page. 
 
 ## UX Deliverables
+Being that our team does not have experience with tree planting, we thought it was important to do research and gain insight from those who have. The UX Deliverables page on the Figma holds a brief compilation of the research that we did. Our competitive analysis ties in closely with where we drew our inspiration. The user persona is a fictitious person that hosts an example of who we think would use our site and thus should motivate our design and features. This user persona was created after conducting our user interviews that gave insights from tree planting experts, environmental enthusiasts, and city planners. Our amazing interviewees brought our attention to the fact that those who come to our site should leave feeling confident that they can plant a tree that will contribute to SLO's urban forest and improve their community. It should also make people excited to plant trees. While we understand that there is always room for improvement, we believe our site does a good job at addressing these needs.  
 
 
-The colors are based on the current [UFEI](https://ufei.calpoly.edu/) website; the pallets were supplied by Dr. Jenn Yost and were created by the original curators of UFEI. 
-
-Because this site is something that needs to be functional for large amounts of people, we wanted to make sure that the design matched expectations of similar sites. 
-
-
--- Last Updated June 11, 2022
+-- Last Updated June 12, 2022
