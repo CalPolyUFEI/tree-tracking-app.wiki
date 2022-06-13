@@ -44,7 +44,7 @@ We have a field called `show_name` that is either set to _Anonymous_ or the inpu
 
 There is an existing ArcGIS webapp (view code [here](https://github.com/bglossner/tree-tracking-app/blob/f97d68d1af06869df952c91f102e72ddf5ea5d90/packages/frontend/src/constants/ArcGIS.ts#L11)).
 
-You can edit how the map looks, what data is displayed, the icons for trees, what is search-able, how the popup looks and more through editing the webapp in ArcGIS online.
+You can edit how the map looks, what data is displayed, the icons for trees, what is search-able, how the popup looks and more through editing the webapp in ArcGIS online. For specific information on the map we use, refer to the [Creating the Web Mapping Application](https://github.com/bglossner/tree-tracking-app/wiki/Creating-the-Web-Mapping-Application) wiki.
 
 ## Recently Planted Trees
 
